@@ -79,28 +79,55 @@
                     <a href="{% url 'catalog:category' category_slug='cars' %}" class="btn-elite btn-elite-ghost ed-hero__cta-secondary">Смотреть каталог</a>
                 </div>
             </div>
-            {% comment %} Временно убрано фото руководителя и партнёра {% endcomment %}
-            {% comment %}
-            <figure class="ed-hero__photo">
-                <img
-                    src="{% static 'images/team/leadership.webp' %}?v=1"
-                    alt="Козлов Александр Михайлович, руководитель Техника Года, и Жэнь Джуншуай (Гриша), партнёр из Китая"
-                    width="1024"
-                    height="682"
-                    fetchpriority="high"
-                    decoding="async"
-                >
-                <figcaption class="ed-hero__caption">
-                    <span><strong>Козлов Александр Михайлович</strong> — руководитель</span>
-                    <span class="ed-hero__caption-sep" aria-hidden="true"></span>
-                    <span><strong>Жэнь Джуншуай</strong> (Гриша) — партнёр из&nbsp;Китая</span>
-                </figcaption>
-                <p class="ed-hero__photo-badge">
-                    <span class="ed-hero__photo-badge-accent">От подбора до ключей</span>
-                    — берём всё на себя
+            <aside class="ed-hero__process" aria-label="Как проходит заказ автомобиля">
+                <div class="ed-hero__process-head">
+                    <span class="ed-hero__process-kicker">Понятно на каждом этапе</span>
+                    <span class="ed-hero__process-count" aria-hidden="true">01 — 03</span>
+                </div>
+
+                <div class="ed-hero__route" aria-label="Маршрут автомобиля: Китай — Благовещенск">
+                    <span class="ed-hero__route-point">
+                        <span class="ed-hero__route-dot" aria-hidden="true"></span>
+                        <span>Китай</span>
+                    </span>
+                    <span class="ed-hero__route-line" aria-hidden="true">
+                        <span class="ed-hero__route-marker"></span>
+                    </span>
+                    <span class="ed-hero__route-point ed-hero__route-point--end">
+                        <span class="ed-hero__route-dot" aria-hidden="true"></span>
+                        <span>Благовещенск</span>
+                    </span>
+                </div>
+
+                <ol class="ed-hero__steps">
+                    <li class="ed-hero__step">
+                        <span class="ed-hero__step-number" aria-hidden="true">01</span>
+                        <div>
+                            <h2>Подбираем автомобиль</h2>
+                            <p>Учитываем ваши пожелания и рассчитываем стоимость под ключ.</p>
+                        </div>
+                    </li>
+                    <li class="ed-hero__step">
+                        <span class="ed-hero__step-number" aria-hidden="true">02</span>
+                        <div>
+                            <h2>Проверяем до оплаты</h2>
+                            <p>Проводим диагностику и отправляем фото- и видеоотчёт.</p>
+                        </div>
+                    </li>
+                    <li class="ed-hero__step">
+                        <span class="ed-hero__step-number" aria-hidden="true">03</span>
+                        <div>
+                            <h2>Доставляем под ключ</h2>
+                            <p>Организуем доставку и оформление до Благовещенска.</p>
+                        </div>
+                    </li>
+                </ol>
+
+                <p class="ed-hero__process-note">
+                    <span aria-hidden="true"></span>
+                    На связи от первого расчёта до получения автомобиля
                 </p>
-            </figure>
-            {% endcomment %}
+            </aside>
         </div>
     </section>
     <div class="home-search-block reveal">
